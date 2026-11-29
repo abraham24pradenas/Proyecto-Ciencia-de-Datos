@@ -26,7 +26,7 @@ Debido al quiebre estructural por el superciclo de precios de 2020–2024, el mo
 
 - `notebooks/04_Modelado_Final_Streamlit.ipynb`: Entrenamiento, evaluación comparativa y exportación de artefactos.
 - `powerbi/Exportaciones No Metálicas Final.pbix`: Tablero interactivo de motivación, datos, EDA y conclusiones.
-- `src/app_final/`: Aplicación final en Streamlit (`app.py`, `modelo_rf_2019.zip`, `metricas_comparacion.csv`, `metadatos_streamlit.json`, `requirements.txt` y `COMO_ABRIR_STREAMLIT.txt`).
+- `src/app_final/`: Aplicación final en Streamlit (`app.py`, `modelo_rf_2019.zip`, `metricas_comparacion.csv`, `metadatos_streamlit.json`, `requirements.txt` y `instrucciones_para_abrir_streamlit.txt`).
 
 ## Cómo ejecutar el Streamlit final
 
