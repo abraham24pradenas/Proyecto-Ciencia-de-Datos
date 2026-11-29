@@ -1,6 +1,6 @@
 # Avance Final — Predicción del Valor FOB (Minería No Metálica de Chile)
 
-**Integrantes:** Andrea Santander, Marcos Vicuña, Abraham Pradenas Ruz.
+**Integrantes:** Andrea Santander, Marcos Vicuña, Abraham Pradenas.
 
 ## Resumen del Proyecto
 
