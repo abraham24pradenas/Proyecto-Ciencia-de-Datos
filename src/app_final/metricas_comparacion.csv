@@ -1,0 +1,4 @@
+Modelo,MAE (Miles USD),RMSE (Miles USD),MAPE (%),R2
+Referencia 1: Media de Y (Entrenamiento),7874.17,21853.12,742413.46,-0.0029
+Referencia 2: Regresión Lineal (1 variable: Volumen),7265.33,20904.47,678755.32,0.0822
+Modelo Final: Random Forest,2704.82,13085.81,34131.25,0.6404

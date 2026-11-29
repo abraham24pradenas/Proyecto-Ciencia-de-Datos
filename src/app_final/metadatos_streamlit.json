@@ -1,0 +1,49 @@
+{
+    "periodo_entrenamiento": "2005-2016",
+    "periodo_prueba": "2017-2019",
+    "n_train": 4798,
+    "n_test": 1122,
+    "familias_producto": [
+        "Litio",
+        "Otros No Metálicos",
+        "Potasio y Fertilizantes",
+        "Yodo"
+    ],
+    "regiones_destino": [
+        "Asia-Pacífico",
+        "Europa No-UE",
+        "Medio Oriente y Norte de África (MENA)",
+        "Mercosur",
+        "Norteamérica",
+        "Resto de LATAM y Caribe",
+        "Unión Europea",
+        "África Subsahariana"
+    ],
+    "rangos_numericos": {
+        "Volumen_Fisico_Ton": {
+            "min": 0.0,
+            "mediana": 150.55,
+            "max": 6635053.874
+        },
+        "Inflacion_Destino_%": {
+            "min": -4.44754686876746,
+            "mediana": 3.39809194746308,
+            "max": 254.948534781816
+        },
+        "PIB_Pais_Destino": {
+            "min": 391455555.555556,
+            "mediana": 334966134804.887,
+            "max": 21539982000000.0
+        },
+        "Crecimiento_PIB_Destino_%": {
+            "min": -27.6190476190476,
+            "mediana": 3.25224477218451,
+            "max": 14.5197497108994
+        },
+        "Tipo_Cambio_Promedio_USD_CLP": {
+            "min": 479.5408106034327,
+            "mediana": 548.9545983793179,
+            "max": 703.2037229097806
+        }
+    }
+}

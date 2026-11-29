@@ -1,0 +1,76 @@
+================================================================
+COMO ABRIR Y CERRAR LA APP DE STREAMLIT (TERMINAL DE WINDOWS)
+================================================================
+
+PASO 1: ABRIR LA TERMINAL
+-------------------------
+1. Presiona la tecla Windows (o haz clic en el menu Inicio).
+2. Escribe: cmd   (o "Terminal")
+3. Abre "Simbolo del sistema" o "Terminal".
+
+
+PASO 2: IR A LA CARPETA DEL PROYECTO
+------------------------------------
+A) Si usas la ruta original (en el disco D):
+Copia y pega cada linea en la terminal y presiona ENTER despues de cada una:
+
+D:
+
+cd "D:\Universidad Federico Santa María\4to semestre\Taller de Ciencia de Datos\Avance final\proyecto_mineria_streamlit"
+
+
+B) Si guardaste la carpeta en OTRA RUTA (en otro computador):
+1. Abre tu carpeta "proyecto_mineria_streamlit" en el Explorador de Windows.
+2. Haz clic en la barra de direccion de arriba y copia tu ruta (Ctrl + C).
+3. Si tu carpeta esta en un disco distinto a C: (por ejemplo D: o E:),
+   primero escribe la letra de tu disco con dos puntos y presiona ENTER:
+
+   D:
+
+   (Si tu carpeta esta en el disco C:, saltate ese paso).
+4. Luego escribe cd, un espacio, pega tu ruta ENTRE COMILLAS y presiona ENTER:
+
+   cd "PEGA_AQUI_TU_RUTA"
+
+   Ejemplo si esta en el Escritorio:
+   cd "C:\Users\TuNombre\Desktop\proyecto_mineria_streamlit"
+
+(Nota: Si usas PowerShell en vez de cmd, basta con pegar solo la linea del cd "..." y presionar ENTER).
+
+
+PASO 3: INSTALAR LIBRERIAS (SOLO LA PRIMERA VEZ EN UN PC NUEVO)
+---------------------------------------------------------------
+Si es la primera vez que ejecutas la app en ese computador, escribe esto
+y presiona ENTER (espera a que termine):
+
+pip install -r requirements.txt
+
+
+PASO 4: EJECUTAR STREAMLIT
+--------------------------
+Escribe el siguiente comando y presiona ENTER:
+
+streamlit run app.py
+
+(Si es la primera vez y te pide correo "Email:", solo presiona ENTER sin escribir nada).
+(Si llega a salir error de que no reconoce el comando, usa este otro):
+
+python -m streamlit run app.py
+
+
+PASO 5: USAR LA APLICACION
+--------------------------
+- El navegador se abrira solo en: http://localhost:8501
+- Si no se abre solo, abre Chrome o Edge y escribe localhost:8501 arriba.
+- IMPORTANTE: NO cierres la ventana de la terminal mientras uses la app.
+  Solo minimizala. Si la cierras, la pagina dejara de funcionar.
+
+
+================================================================
+COMO CERRAR LA APP AL TERMINAR
+================================================================
+1. Vuelve a la ventana de la terminal que dejaste minimizada y haz clic adentro.
+2. Presiona las teclas: Ctrl + C
+   (Si no se detiene al primer intento, presiona Ctrl + C otra vez).
+3. Cuando vuelva a aparecer la ruta de la carpeta, ya puedes cerrar la
+   terminal y la pestana del navegador.
